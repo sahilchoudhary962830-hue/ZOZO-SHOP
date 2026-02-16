@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZOZO-SHOP | Online Shopping</title>
+  <link rel="stylesheet" href="zozo.css">
+</head>
+<body>
+
+<div class="header">
+  <h1 class="heading">ZOZO-SHOP</h1>
+
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search products...">
+  </div>
+
+  <div class="cart">
+    🛒 Cart (<span id="cartCount">0</span>)
+  </div>
+</div>
+
+<div class="filters">
+  <div class="cart-section">
+  <h2>My Cart</h2>
+
+  <div id="cartItems">
+    <!-- JS yaha items add karega -->
+  </div>
+
+  <hr>
+
+  <h3>Total: ₹ <span id="totalPrice">0</span></h3>
+</div>
+
+  <button data-filter="all">All</button>
+  <button data-filter="shoes">Shoes</button>
+  <button data-filter="watches">Watches</button>
+  <button data-filter="bags">Bags</button>
+</div>
+
+<div class="products">
+
+
+  <!-- CART SECTION -->
+<div class="cart-section">
+  <h2>My Cart</h2>
+  <div id="cartItems"></div>
+  <h3>Total: ₹ <span id="totalPrice">0</span></h3>
+</div>
+
+
+  <!-- SHOES -->
+  <div class="card" data-category="shoes">
+    <div class="badge">20% OFF</div>
+    <div class="img-box">
+      <img src="nike1.jpg" alt="Nike Shoe">
+    </div>
+    <h3>Nike Air Zoom</h3>
+    <div class="rating">★★★★☆</div>
+    <p class="price">₹ 1,999</p>
+    <button class="btn add-to-cart">Add to Cart</button>
+  </div>
+
+  <div class="card" data-category="shoes">
+    <div class="badge">20% OFF</div>
+    <div class="img-box">
+      <img src="air max ltd 3.webp" alt="Nike Shoe">
+    </div>
+    <h3>Nike Air Max Ltd 3</h3>
+    <div class="rating">★★★★☆</div>
+    <p class="price">₹ 39,999</p>
+    <button class="btn add-to-cart">Add to Cart</button>
+  </div>
+
+  <div class="card" data-category="shoes">
+    <div class="badge">20% OFF</div>
+    <div class="img-box">
+      <img src="nike air max plus 3.webp" alt="Nike Shoe">
+    </div>
+    <h3>Nike Air Max Plus 3</h3>
+    <div class="rating">★★★★☆</div>
+    <p class="price">₹ 29,999</p>
+    <button class="btn add-to-cart">Add to Cart</button>
+  </div>
+
+  <div class="card" data-category="shoes">
+    <div class="badge">20% OFF</div>
+    <div class="img-box">
+      <img src="nike mens air jorden 3.webp" alt="Nike Shoe">
+    </div>
+    <h3>Nike Men's Air Jorden 3</h3>
+    <div class="rating">★★★★☆</div>
+    <p class="price">₹ 19,000</p>
+    <button class="btn add-to-cart">Add to Cart</button>
+  </div>
+
+  <div class="card" data-category="shoes">
+    <div class="badge">20% OFF</div>
+    <div class="img-box">
+      <img src="nike mens alphafly 3.webp" alt="Nike Shoe">
+    </div>
+    <h3>Nike Men's Alphafly 3</h3>
+    <div class="rating">★★★★☆</div>
+    <p class="price">₹ 29,999</p>
+    <button class="btn add-to-cart">Add to Cart</button>
+  </div>
+
+  <!-- WATCHES -->
+  <div class="card" data-category="watches">
+    <div class="badge">15% OFF</div>
+    <div class="img-box">
+      <img src="american viber.webp" alt="Watch">
+    </div>
+    <h3>American Viber</h3>
+    <div class="rating">★★★★☆</div>
+    <p class="price">₹ 4,999</p>
+    <button class="btn add-to-cart">Add to Cart</button>
+  </div>
+
+  <div class="card" data-category="watches">
+    <div class="badge">10% OFF</div>
+    <div class="img-box">
+      <img src="casio vintage.webp" alt="Watch">
+    </div>
+    <h3>Casio Vintage</h3>
+    <div class="rating">★★★★☆</div>
+    <p class="price">₹ 41,999</p>
+    <button class="btn add-to-cart">Add to Cart</button>
+  </div>
+
+  <div class="card" data-category="watches">
+    <div class="badge">25% OFF</div>
+    <div class="img-box">
+      <img src="cerruti 1881.webp" alt="Watch">
+    </div>
+    <h3>Cerruti 1881</h3>
+    <div class="rating">★★★★☆</div>
+    <p class="price">₹ 4,12,999</p>
+    <button class="btn add-to-cart">Add to Cart</button>
+  </div>
+
+  <div class="card" data-category="watches">
+    <div class="badge">15% OFF</div>
+    <div class="img-box">
+      <img src="fossil machine.webp" alt="Watch">
+    </div>
+    <h3>Fossil Machine</h3>
+    <div class="rating">★★★★☆</div>
+    <p class="price">₹ 29,999</p>
+    <button class="btn add-to-cart">Add to Cart</button>
+  </div>
+
+  <!-- BAGS -->
+  <div class="card" data-category="bags">
+    <div class="badge">25% OFF</div>
+    <div class="img-box">
+      <img src="allen solly women handbag.webp" alt="Bag">
+    </div>
+    <h3>Allen Solly Women's Handbag</h3>
+    <div class="rating">★★★★★</div>
+    <p class="price">₹ 11,499</p>
+    <button class="btn add-to-cart">Add to Cart</button>
+  </div>
+
+  <div class="card" data-category="bags">
+    <div class="badge">25% OFF</div>
+    <div class="img-box">
+      <img src="exotic womwn striped line handbag.webp" alt="Bag">
+    </div>
+    <h3>Exotic Women's Handbag</h3>
+    <div class="rating">★★★★★</div>
+    <p class="price">₹ 14,499</p>
+    <button class="btn add-to-cart">Add to Cart</button>
+  </div>
+
+  <div class="card" data-category="bags">
+    <div class="badge">25% OFF</div>
+    <div class="img-box">
+      <img src="safari omega laptop backpack.webp" alt="Bag">
+    </div>
+    <h3>Safari Omega Laptop Backpack</h3>
+    <div class="rating">★★★★★</div>
+    <p class="price">₹ 1,499</p>
+    <button class="btn add-to-cart">Add to Cart</button>
+  </div>
+
+</div>
+
+<!-- JS SAME AS YOURS -->
+<script>
+const searchInput = document.getElementById("searchInput");
+const filterButtons = document.querySelectorAll(".filters button");
+const cards = document.querySelectorAll(".card");
+
+let activeFilter = "all";
+
+filterButtons.forEach(btn => {
+  btn.addEventListener("click", () => {
+    activeFilter = btn.dataset.filter;
+    applyFilterAndSearch();
+  });
+});
+
+searchInput.addEventListener("keyup", applyFilterAndSearch);
+
+function applyFilterAndSearch(){
+  const searchValue = searchInput.value.toLowerCase();
+
+  cards.forEach(card => {
+    const title = card.querySelector("h3").innerText.toLowerCase();
+    const category = card.dataset.category;
+
+    const matchSearch = title.includes(searchValue);
+    const matchFilter = (activeFilter === "all" || activeFilter === category);
+
+    card.style.display = (matchSearch && matchFilter) ? "block" : "none";
+  });
+}
+</script>
+
+<script>
+let cart = JSON.parse(localStorage.getItem("zozoCart")) || [];
+
+let total = 0;
+
+const cartItemsDiv = document.getElementById("cartItems");
+const totalPriceEl = document.getElementById("totalPrice");
+const cartCountEl = document.getElementById("cartCount");
+
+document.querySelectorAll(".add-to-cart").forEach(btn => {
+  btn.addEventListener("click", () => {
+
+    const card = btn.closest(".card");
+    const name = card.querySelector("h3").innerText;
+    const price = parseInt(
+      card.querySelector(".price").innerText.replace("₹","").replace(",","")
+    );
+
+    cart.push({ name, price });
+    updateCart();
+  });
+});
+
+function updateCart(){
+  cartItemsDiv.innerHTML = "";
+  total = 0;
+
+  cart.forEach(item => {
+    total += item.price;
+
+    const div = document.createElement("div");
+    div.className = "cart-item";
+    div.innerHTML = `
+      <span>${item.name}</span>
+      <span>₹ ${item.price}</span>
+    `;
+    cartItemsDiv.appendChild(div);
+  });
+
+  totalPriceEl.innerText = total;
+  cartCountEl.innerText = cart.length;
+    localStorage.setItem("zozoCart", JSON.stringify(cart));
+
+}
+updateCart();
+
+</script>
+
+
+
+
+</body>
+</html>
